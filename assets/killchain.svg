@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205" role="img" aria-label="Methodology: recon, enumerate, exploit, escalate, report">
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Liberation Mono','Courier New',monospace; }
+  .wire { stroke: #00ffcc; stroke-opacity: .25; stroke-width: 2; fill: none; }
+  .flow { stroke: #00ffcc; stroke-width: 2; fill: none; stroke-dasharray: 6 14; animation: dash 1.2s linear infinite; }
+  @keyframes dash { to { stroke-dashoffset: -20; } }
+  .ret { stroke: #00ffcc; stroke-opacity: .2; stroke-width: 1.5; fill: none; stroke-dasharray: 3 7; }
+  .node { stroke: #00ffcc; stroke-width: 2; }
+  .ico { font-size: 24px; }
+  .lbl { fill: #c9d1d9; font-size: 13px; letter-spacing: 1px; }
+  .pkt { fill: #00ffcc; offset-path: path("M110 82H890"); animation: move 7.5s linear infinite; }
+  @keyframes move { 0% { offset-distance: 0%; opacity: 1; } 80% { offset-distance: 100%; opacity: 1; } 81%,100% { offset-distance: 100%; opacity: 0; } }
+  .note { fill: #8b949e; font-size: 11px; letter-spacing: 1px; }
+  .n0{animation:n0 7.5s linear infinite}@keyframes n0{0%,0.0%{stroke-opacity:.35;fill:#0f1720}0.0%,92%{stroke-opacity:1;fill:#062a2a}100%{stroke-opacity:.35;fill:#0f1720}}.n1{animation:n1 7.5s linear infinite}@keyframes n1{0%,19.9%{stroke-opacity:.35;fill:#0f1720}20.0%,92%{stroke-opacity:1;fill:#062a2a}100%{stroke-opacity:.35;fill:#0f1720}}.n2{animation:n2 7.5s linear infinite}@keyframes n2{0%,39.9%{stroke-opacity:.35;fill:#0f1720}40.0%,92%{stroke-opacity:1;fill:#062a2a}100%{stroke-opacity:.35;fill:#0f1720}}.n3{animation:n3 7.5s linear infinite}@keyframes n3{0%,59.9%{stroke-opacity:.35;fill:#0f1720}60.0%,92%{stroke-opacity:1;fill:#062a2a}100%{stroke-opacity:.35;fill:#0f1720}}.n4{animation:n4 7.5s linear infinite}@keyframes n4{0%,79.9%{stroke-opacity:.35;fill:#0f1720}80.0%,92%{stroke-opacity:1;fill:#062a2a}100%{stroke-opacity:.35;fill:#0f1720}}
+</style>
+<rect width="1000" height="205" rx="12" fill="#0b0f14" stroke="#1f2a37"/>
+<path class="wire" d="M110 82H890"/>
+<path class="flow" d="M110 82H890"/>
+<path class="ret" d="M890 116C890 178,110 178,110 116"/>
+<text class="note" x="500.0" y="186" text-anchor="middle">responsible disclosure  -&gt;  back to recon</text>
+<circle class="node n0" cx="110" cy="82" r="34"/><text class="ico" x="110" y="91" text-anchor="middle">&#x1F50D;</text><text class="lbl" x="110" y="148" text-anchor="middle">0x00 RECON</text><circle class="node n1" cx="305" cy="82" r="34"/><text class="ico" x="305" y="91" text-anchor="middle">&#x1F9ED;</text><text class="lbl" x="305" y="148" text-anchor="middle">0x01 ENUMERATE</text><circle class="node n2" cx="500" cy="82" r="34"/><text class="ico" x="500" y="91" text-anchor="middle">&#x1F4A5;</text><text class="lbl" x="500" y="148" text-anchor="middle">0x02 EXPLOIT</text><circle class="node n3" cx="695" cy="82" r="34"/><text class="ico" x="695" y="91" text-anchor="middle">&#x1F513;</text><text class="lbl" x="695" y="148" text-anchor="middle">0x03 ESCALATE</text><circle class="node n4" cx="890" cy="82" r="34"/><text class="ico" x="890" y="91" text-anchor="middle">&#x1F4DD;</text><text class="lbl" x="890" y="148" text-anchor="middle">0x04 REPORT</text>
+<circle class="pkt" r="6"/>
+</svg>
